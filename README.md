@@ -8,7 +8,7 @@ Sales Management is a comprehensive desktop application designed to handle sales
 
 ## Technology Stack
 
-- **Framework**: .NET 9.0 Windows
+- **Framework**: .NET 8.0 Windows
 - **UI**: Windows Forms
 - **Database**: SQL Server (via Microsoft.Data.SqlClient)
 - **Architecture**: Multi-layer architecture
