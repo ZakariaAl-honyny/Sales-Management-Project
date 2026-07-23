@@ -1,6 +1,6 @@
 # Sales Management
 
-A Windows Forms desktop application for managing sales operations, built with .NET 9.0.
+A Windows Forms desktop application for managing sales operations, built with .NET 8.0.
 
 ## Overview
 
