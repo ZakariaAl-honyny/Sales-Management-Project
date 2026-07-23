@@ -27,7 +27,7 @@ Sales Management/
 
 ## Prerequisites
 
-- .NET 9.0 SDK
+- .NET 8.0 SDK
 - Windows OS (for WinForms)
 - SQL Server (for database operations)
 
